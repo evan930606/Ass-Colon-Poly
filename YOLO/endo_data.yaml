@@ -1,0 +1,18 @@
+# 這裡請填寫 "image" 資料夾的 絕對路徑 或 相對路徑
+# 假設 pytorch_312 與 image 資料夾在同一層
+path: ../image 
+
+train: 
+  - EndoScene/TrainDataset/images
+  - kvasir-seg/images
+  - kvasir-sessile/images
+
+val: 
+  - EndoScene/ValidationDataset/images
+
+test:
+  - EndoScene/TestDataset/images
+
+# 類別設定
+nc: 1
+names: ['polyp'] # 息肉/病灶

@@ -1,0 +1,7 @@
+Metric,Value
+mAP@0.5,0.9247
+mAP@0.5:0.95,0.6975
+Precision,0.8957
+Recall,0.8297
+FPS (GPU),132.7
+Params (M),2.58
